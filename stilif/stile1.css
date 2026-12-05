@@ -1,0 +1,854 @@
+/* Reset e stili base */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    line-height: 1.6;
+    color: #333;
+}
+
+/* Header e Navigazione */
+.navbar {
+    background-color: #1a1a1a;
+    padding: 1rem 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo h1 {
+    color: #fff;
+    font-size: 1.8rem;
+    font-weight: 700;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 2rem;
+}
+
+.nav-links a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: #ff4d4d;
+}
+
+.auth-buttons {
+    display: flex;
+    gap: 1rem;
+}
+
+/* Bottoni */
+.btn {
+    padding: 0.5rem 1.5rem;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.btn-login {
+    color: #fff;
+    border: 2px solid #fff;
+}
+
+.btn-register {
+    background-color: #ff4d4d;
+    color: #fff;
+}
+
+.btn-primary {
+    background-color: #ff4d4d;
+    color: #fff;
+    padding: 1rem 2rem;
+    font-size: 1.1rem;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+/* Hero Section */
+.hero {
+    background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('../img/hero-bg.jpg');
+    background-size: cover;
+    background-position: center;
+    height: 80vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: #fff;
+    margin-top: 4rem;
+}
+
+.hero-content {
+    max-width: 800px;
+    padding: 2rem;
+}
+
+.hero-content h2 {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+}
+
+.hero-content p {
+    font-size: 1.2rem;
+    margin-bottom: 2rem;
+}
+
+/* Features Section */
+.features {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+    padding: 4rem 5%;
+    background-color: #f9f9f9;
+}
+
+.feature-card {
+    text-align: center;
+    padding: 2rem;
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+}
+
+.feature-card:hover {
+    transform: translateY(-5px);
+}
+
+.feature-card i {
+    font-size: 2.5rem;
+    color: #ff4d4d;
+    margin-bottom: 1rem;
+}
+
+/* Corsi e Eventi Sections */
+.corsi-in-evidenza,
+.eventi-prossimi {
+    padding: 4rem 5%;
+}
+
+.corsi-in-evidenza h2,
+.eventi-prossimi h2 {
+    text-align: center;
+    margin-bottom: 2rem;
+    font-size: 2rem;
+}
+
+.corsi-grid,
+.eventi-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+}
+
+/* Footer */
+footer {
+    background-color: #1a1a1a;
+    color: #fff;
+    padding: 4rem 5% 2rem;
+}
+
+.footer-content {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+    margin-bottom: 2rem;
+}
+
+.footer-section h3 {
+    margin-bottom: 1rem;
+    color: #ff4d4d;
+}
+
+.footer-bottom {
+    text-align: center;
+    padding-top: 2rem;
+    border-top: 1px solid #333;
+}
+
+/* Auth Pages */
+.auth-page {
+    padding: 8rem 5% 4rem;
+    min-height: 100vh;
+    background-color: #f9f9f9;
+}
+
+.auth-container {
+    max-width: 500px;
+    margin: 0 auto;
+    padding: 2rem;
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.auth-container h2 {
+    text-align: center;
+    margin-bottom: 2rem;
+    color: #333;
+}
+
+.auth-form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.form-group label {
+    font-weight: 500;
+    color: #333;
+}
+
+.form-group input {
+    padding: 0.8rem;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 1rem;
+}
+
+.form-group input:focus {
+    outline: none;
+    border-color: #ff4d4d;
+}
+
+.error-message {
+    background-color: #ffebee;
+    color: #c62828;
+    padding: 1rem;
+    border-radius: 5px;
+    margin-bottom: 1rem;
+}
+
+.success-message {
+    background-color: #e8f5e9;
+    color: #2e7d32;
+    padding: 1rem;
+    border-radius: 5px;
+    margin-bottom: 1rem;
+}
+
+.auth-links {
+    text-align: center;
+    margin-top: 1.5rem;
+}
+
+.auth-links a {
+    color: #ff4d4d;
+    text-decoration: none;
+}
+
+.auth-links a:hover {
+    text-decoration: underline;
+}
+
+/* Course and Event Cards */
+.corso-card,
+.evento-card {
+    background-color: #fff;
+    border-radius: 10px;
+    padding: 1.5rem;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+}
+
+.corso-card:hover,
+.evento-card:hover {
+    transform: translateY(-5px);
+}
+
+.corso-card h3,
+.evento-card h3 {
+    color: #333;
+    margin-bottom: 1rem;
+    font-size: 1.5rem;
+}
+
+.corso-info,
+.evento-info {
+    margin: 1rem 0;
+}
+
+.corso-info p,
+.evento-info p {
+    margin: 0.5rem 0;
+    color: #666;
+}
+
+.corso-info i,
+.evento-info i {
+    color: #ff4d4d;
+    margin-right: 0.5rem;
+    width: 20px;
+}
+
+/* Page Headers */
+.page-header {
+    text-align: center;
+    padding: 6rem 5% 3rem;
+    background-color: #1a1a1a;
+    color: #fff;
+}
+
+.page-header h1 {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+
+.page-header p {
+    font-size: 1.2rem;
+    color: #ccc;
+}
+
+/* Prenotazioni Page */
+.prenotazioni-page {
+    padding: 8rem 5% 4rem;
+    min-height: 100vh;
+    background-color: #f9f9f9;
+}
+
+.prenotazioni-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+    margin-top: 2.5rem;
+    align-items: flex-start;
+}
+
+.spazi-disponibili h2,
+.prenotazione-form h2 {
+    margin-bottom: 1.5rem;
+    color: #333;
+}
+
+.spazi-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2.5rem;
+    margin-bottom: 2.5rem;
+}
+
+.spazio-card {
+    background-color: #fff;
+    border-radius: 16px;
+    padding: 2rem;
+    box-shadow: 0 6px 16px rgba(0,0,0,0.10);
+    transition: transform 0.3s ease, box-shadow 0.3s;
+    margin-bottom: 1rem;
+}
+
+.spazio-card:hover {
+    transform: translateY(-8px) scale(1.03);
+    box-shadow: 0 12px 24px rgba(0,0,0,0.13);
+}
+
+.spazio-card h3 {
+    color: #333;
+    margin-bottom: 1rem;
+    font-size: 1.3rem;
+}
+
+.spazio-info {
+    margin-top: 1rem;
+}
+
+.spazio-info p {
+    margin: 0.5rem 0;
+    color: #666;
+}
+
+.spazio-info i {
+    color: #ff4d4d;
+    margin-right: 0.5rem;
+    width: 20px;
+}
+
+.prenotazione-form {
+    background-color: #fff;
+    padding: 2.5rem;
+    border-radius: 16px;
+    box-shadow: 0 6px 16px rgba(0,0,0,0.10);
+}
+
+.prenotazione-form .form-group {
+    margin-bottom: 2.2rem;
+}
+
+.prenotazione-form select {
+    width: 100%;
+    padding: 0.8rem;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 1rem;
+}
+
+.prenotazione-form select:focus {
+    outline: none;
+    border-color: #ff4d4d;
+}
+
+.prenotazione-form button[type="submit"] {
+    margin-top: 1.5rem;
+    padding: 1rem 2.5rem;
+    font-size: 1.15rem;
+    border-radius: 25px;
+    background: linear-gradient(90deg, #ff4d4d 60%, #ff7e5f 100%);
+    box-shadow: 0 2px 8px rgba(255,77,77,0.10);
+    border: none;
+    transition: background 0.3s, box-shadow 0.3s;
+}
+
+.prenotazione-form button[type="submit"]:hover {
+    background: linear-gradient(90deg, #ff7e5f 0%, #ff4d4d 100%);
+    box-shadow: 0 6px 16px rgba(255,77,77,0.18);
+}
+
+/* Contatti Page */
+.contatti-page {
+    padding: 8rem 5% 4rem;
+    min-height: 100vh;
+    background-color: #f9f9f9;
+}
+
+.contatti-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+    margin-top: 2rem;
+    align-items: stretch;
+}
+
+.contatti-info,
+.contatti-form {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.contatti-info h2,
+.contatti-form h2 {
+    margin-bottom: 1.5rem;
+    color: #333;
+}
+
+.contatti-info {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.contatti-info .info-card:not(:last-child) {
+    margin-bottom: 1rem;
+}
+
+.info-card {
+    background-color: #fff;
+    padding: 1.5rem;
+    border-radius: 10px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.10);
+    border: 1.5px solid #f0f0f0;
+}
+
+.info-item {
+    display: flex;
+    align-items: flex-start;
+    margin-bottom: 1rem;
+}
+
+.info-item:last-child {
+    margin-bottom: 0;
+}
+
+.info-item i {
+    font-size: 1.5rem;
+    color: #ff4d4d;
+    margin-right: 1rem;
+    margin-top: 0.5rem;
+}
+
+.info-item h3 {
+    color: #333;
+    margin-bottom: 0.5rem;
+}
+
+.info-item p {
+    color: #666;
+    margin: 0.2rem 0;
+}
+
+.contatti-form {
+    background-color: #fff;
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    
+}
+
+.contatti-form textarea {
+    width: 100%;
+    padding: 0.8rem;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 1rem;
+    resize: vertical;
+    margin-bottom: 1rem;
+}
+
+.contatti-form textarea:focus {
+    outline: none;
+    border-color: #ff4d4d;
+}
+
+.mappa-section {
+    margin-top: 4rem;
+}
+
+.mappa-section h2 {
+    text-align: center;
+    margin-bottom: 2rem;
+    color: #333;
+}
+
+.mappa-container {
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.map-container {
+    margin-top: 2.5rem;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+        padding: 1rem;
+    }
+
+    .nav-links {
+        margin: 1rem 0;
+        flex-direction: column;
+        text-align: center;
+        gap: 1rem;
+    }
+
+    .auth-buttons {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .hero-content h2 {
+        font-size: 2rem;
+    }
+
+    .auth-container {
+        padding: 1.5rem;
+    }
+
+    .page-header {
+        padding: 5rem 1rem 2rem;
+    }
+
+    .page-header h1 {
+        font-size: 2rem;
+    }
+
+    .prenotazioni-container,
+    .contatti-container {
+        grid-template-columns: 1fr;
+    }
+
+    .prenotazione-form,
+    .contatti-form,
+    .info-card {
+        padding: 1.5rem;
+    }
+
+    .info-item {
+        margin-bottom: 1.5rem;
+    }
+
+    .mappa-container {
+        height: 300px;
+    }
+
+    .contatti-info {
+        gap: 1.5rem;
+    }
+
+    .contatti-form {
+        margin-bottom: 1.5rem;
+    }
+
+    .mappa-section {
+        margin-top: 2.5rem;
+    }
+
+    .contatti-info .info-card:not(:last-child) {
+        margin-bottom: 1.2rem;
+    }
+
+    .map-container {
+        margin-top: 1.5rem;
+    }
+}
+
+/* Profilo Page */
+.profilo-page {
+    padding: 8rem 5% 4rem;
+    min-height: 100vh;
+    background-color: #f9f9f9;
+}
+
+.profilo-container {
+    display: grid;
+    grid-template-columns: 300px 1fr;
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+.profilo-sidebar {
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    padding: 2rem;
+}
+
+.user-info {
+    text-align: center;
+    margin-bottom: 2rem;
+    padding-bottom: 2rem;
+    border-bottom: 1px solid #eee;
+}
+
+.user-avatar {
+    font-size: 4rem;
+    color: #ff4d4d;
+    margin-bottom: 1rem;
+}
+
+.user-info h2 {
+    color: #333;
+    margin-bottom: 0.5rem;
+    font-size: 1.3rem;
+}
+
+.user-info p {
+    color: #666;
+}
+
+.profilo-nav {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.profilo-nav a {
+    color: #333;
+    text-decoration: none;
+    padding: 0.8rem 1rem;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+}
+
+.profilo-nav a:hover,
+.profilo-nav a.active {
+    background-color: #ff4d4d;
+    color: #fff;
+}
+
+.profilo-content {
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    padding: 2rem;
+}
+
+.profilo-section {
+    display: none;
+}
+
+.profilo-section:first-child {
+    display: block;
+}
+
+.profilo-section h2 {
+    color: #333;
+    margin-bottom: 2rem;
+    padding-bottom: 1rem;
+    border-bottom: 2px solid #ff4d4d;
+}
+
+/* Prenotazioni List */
+.prenotazioni-list {
+    display: grid;
+    gap: 1.5rem;
+}
+
+.prenotazione-card {
+    background-color: #f9f9f9;
+    border-radius: 8px;
+    padding: 1.5rem;
+    transition: transform 0.3s ease;
+}
+
+.prenotazione-card:hover {
+    transform: translateY(-3px);
+}
+
+.prenotazione-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1rem;
+}
+
+.prenotazione-header h3 {
+    color: #333;
+    font-size: 1.2rem;
+}
+
+.stato {
+    padding: 0.3rem 0.8rem;
+    border-radius: 15px;
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+
+.stato.confermata {
+    background-color: #e8f5e9;
+    color: #2e7d32;
+}
+
+.stato.in-attesa {
+    background-color: #fff3e0;
+    color: #ef6c00;
+}
+
+.stato.annullata {
+    background-color: #ffebee;
+    color: #c62828;
+}
+
+.prenotazione-info p {
+    color: #666;
+    margin: 0.5rem 0;
+}
+
+.prenotazione-info i {
+    color: #ff4d4d;
+    margin-right: 0.5rem;
+    width: 20px;
+}
+
+/* Corsi List */
+.corsi-list {
+    display: grid;
+    gap: 1.5rem;
+}
+
+.corso-card {
+    background-color: #f9f9f9;
+    border-radius: 8px;
+    padding: 1.5rem;
+    transition: transform 0.3s ease;
+}
+
+.corso-card:hover {
+    transform: translateY(-3px);
+}
+
+.corso-card h3 {
+    color: #333;
+    margin-bottom: 1rem;
+    font-size: 1.2rem;
+}
+
+.corso-card .descrizione {
+    color: #666;
+    margin-bottom: 1rem;
+}
+
+.corso-info p {
+    color: #666;
+    margin: 0.5rem 0;
+}
+
+.corso-info i {
+    color: #ff4d4d;
+    margin-right: 0.5rem;
+    width: 20px;
+}
+
+.no-data {
+    text-align: center;
+    color: #666;
+    padding: 2rem;
+    background-color: #f9f9f9;
+    border-radius: 8px;
+}
+
+/* Responsive Design for Profile Page */
+@media (max-width: 768px) {
+    .profilo-container {
+        grid-template-columns: 1fr;
+    }
+
+    .profilo-sidebar {
+        margin-bottom: 2rem;
+    }
+
+    .profilo-nav {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .profilo-nav a {
+        flex: 1;
+        text-align: center;
+        min-width: 150px;
+    }
+
+    .prenotazione-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.5rem;
+    }
+
+    .stato {
+        align-self: flex-start;
+    }
+}
+
+
+
+.contatti-form textarea {
+    margin-bottom: 1rem;
+} 
