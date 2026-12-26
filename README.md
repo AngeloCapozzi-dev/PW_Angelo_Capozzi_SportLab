@@ -1,3 +1,5 @@
+<img width="1919" height="918" alt="Screenshot 2026-12-26 173735" src="https://github.com/user-attachments/assets/e4ba1312-a845-4f08-b0ce-255a5a451175" />
+
 # Sport Lab
 
 Sito web gestionale per un centro sportivo, sviluppato in **PHP** con database **MySQL/PhpMyAdmin**.
