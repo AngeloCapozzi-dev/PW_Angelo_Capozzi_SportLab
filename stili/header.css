@@ -1,0 +1,125 @@
+/* ============================================================
+   header.css — Stili dell'header e della navigazione
+   Utilizzato da includes/header.php su tutte le pagine del sito.
+   ============================================================ */
+
+/* Header e Navigazione */
+.navbar {
+    background-color: #1a1a1a;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo h1 {
+    color: #fff;
+    font-size: 1.8rem;
+    font-weight: 700;
+    margin: 20px;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 2rem;
+}
+
+.nav-links a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: #ff4d4d;
+}
+
+.auth-buttons {
+    display: flex;
+    gap: 1rem;
+    margin: 20px;
+}
+
+/* Menu utente (utente autenticato) */
+.user-menu {
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+}
+
+.user-menu .btn-login {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.user-menu .btn-login i {
+    font-size: 1.1rem;
+}
+
+/* Bottoni */
+.btn {
+    padding: 0.5rem 1.5rem;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.btn-login {
+    color: #fff;
+    border: 2px solid #fff;
+}
+
+.btn-register {
+    background-color: #ffffff;
+    color: #000000;
+}
+
+.btn-primary {
+    background-color: #ff4d4d;
+    color: #fff;
+    padding: 1rem 2rem;
+    font-size: 1.1rem;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Responsive header */
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+        padding: 1rem;
+    }
+
+    .nav-links {
+        margin: 1rem 0;
+        flex-direction: column;
+        text-align: center;
+        gap: 1rem;
+    }
+
+    .auth-buttons {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .user-menu {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .user-menu .btn {
+        width: 100%;
+        text-align: center;
+    }
+}
